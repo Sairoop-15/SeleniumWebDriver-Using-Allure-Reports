@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-12T10:30:10 IST" name="Default suite" finished-at="2026-08-12T10:31:17 IST" duration-ms="67262">
+    <groups>
+    </groups>
+    <test started-at="2026-08-12T10:30:10 IST" name="Default test" finished-at="2026-08-12T10:31:17 IST" duration-ms="67262">
+      <class name="com.CICDJenkinsTest.JenkinsCICDTest">
+        <test-method signature="demoBlaze()[pri:0, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:10 IST" name="demoBlaze" finished-at="2026-08-12T10:30:19 IST" duration-ms="9016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demoBlaze -->
+        <test-method signature="altoroMutual()[pri:1, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:19 IST" name="altoroMutual" finished-at="2026-08-12T10:30:22 IST" duration-ms="3032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- altoroMutual -->
+        <test-method signature="facebook()[pri:2, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:22 IST" name="facebook" finished-at="2026-08-12T10:30:24 IST" duration-ms="2491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- facebook -->
+        <test-method signature="amazon()[pri:3, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:24 IST" name="amazon" finished-at="2026-08-12T10:30:26 IST" duration-ms="1971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazon -->
+        <test-method signature="demoBlaze1()[pri:4, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:26 IST" name="demoBlaze1" finished-at="2026-08-12T10:30:34 IST" duration-ms="7382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demoBlaze1 -->
+        <test-method signature="altoroMutual1()[pri:5, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:34 IST" name="altoroMutual1" finished-at="2026-08-12T10:30:38 IST" duration-ms="4402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- altoroMutual1 -->
+        <test-method signature="facebook1()[pri:6, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:38 IST" name="facebook1" finished-at="2026-08-12T10:30:42 IST" duration-ms="3827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- facebook1 -->
+        <test-method signature="amazon1()[pri:7, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:42 IST" name="amazon1" finished-at="2026-08-12T10:30:46 IST" duration-ms="3683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amazon1 -->
+        <test-method signature="flipkart()[pri:8, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:46 IST" name="flipkart" finished-at="2026-08-12T10:30:49 IST" duration-ms="3446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flipkart -->
+        <test-method signature="flipkart1()[pri:9, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:49 IST" name="flipkart1" finished-at="2026-08-12T10:30:57 IST" duration-ms="8252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flipkart1 -->
+        <test-method signature="myntra()[pri:10, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:30:57 IST" name="myntra" finished-at="2026-08-12T10:31:09 IST" duration-ms="11332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myntra -->
+        <test-method signature="ajio()[pri:11, instance:com.CICDJenkinsTest.JenkinsCICDTest@1f9e9475]" started-at="2026-08-12T10:31:09 IST" name="ajio" finished-at="2026-08-12T10:31:17 IST" duration-ms="8203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ajio -->
+      </class> <!-- com.CICDJenkinsTest.JenkinsCICDTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
